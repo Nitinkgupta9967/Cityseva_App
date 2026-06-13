@@ -1,57 +1,33 @@
 # City Seva 🚨
 
-A Flutter-based civic issue reporting platform that enables citizens to report and track local infrastructure issues such as potholes, garbage, waterlogging, and streetlight failures.
+City Seva is a Flutter app that helps citizens report civic issues with photos and location details. It enables issue tracking and community engagement for better city management.
 
 ## Features
 
-- 📸 Report civic issues with photos
-- 📍 Automatic location detection
-- 🗺️ Interactive issue map
-- 🔥 Trending issues based on community engagement
-- 👍 Community voting and tracking
-- 📱 Modern Flutter UI
+- 📸 Report issues with photos
+- 📍 Location-based issue reporting
+- 🗺️ Interactive map view
+- 🔥 Trending issues section
+- 👍 Community voting system
+- 📱 Clean and responsive UI
 
 ---
 
-## Application Screenshots
+## Screenshots
 
-### Feed Dashboard
+<p align="center">
+  <img src="assets/images/Dashboard_page.jpeg" width="220" alt="Dashboard">
+  <img src="assets/images/report_issue_1.jpeg" width="220" alt="Report Issue">
+</p>
 
-![Dashboard](assets/images/Dashboard_page.jpeg)
+<p align="center">
+  <img src="assets/images/report_issue_2.jpeg" width="220" alt="Report Submission">
+  <img src="assets/images/Map_View_page.jpeg" width="220" alt="Map View">
+</p>
 
-The community feed displaying reported issues, status updates, votes, and engagement.
-
----
-
-### Report Issue
-
-![Report Issue](assets/images/report_issue_1.jpeg)
-
-Citizens can select issue type, upload photos, and specify severity levels.
-
----
-
-### Report Submission
-
-![Report Submission](assets/images/report_issue_2.jpeg)
-
-Location detection, issue description, and report submission workflow.
-
----
-
-### Issue Map
-
-![Map View](assets/images/Map_View_page.jpeg)
-
-Interactive map showing reported civic issues across the city.
-
----
-
-### Trending Issues
-
-![Trending Issues](assets/images/Trending_page.jpeg)
-
-Displays the most upvoted and impactful issues requiring attention.
+<p align="center">
+  <img src="assets/images/Trending_page.jpeg" width="220" alt="Trending Issues">
+</p>
 
 ---
 
@@ -59,19 +35,22 @@ Displays the most upvoted and impactful issues requiring attention.
 
 - Flutter
 - Dart
-- Google Maps Flutter
 - Provider
+- Google Maps Flutter
 - Geolocator
 - Shared Preferences
+
+---
 
 ## Future Enhancements
 
 - Real-time notifications
 - Government authority dashboard
-- AI-powered issue categorization
+- AI-based issue categorization
 - Analytics and reporting
-- Multi-city support
+
+---
 
 ## Author
 
-Nitin
+**Nitin**
