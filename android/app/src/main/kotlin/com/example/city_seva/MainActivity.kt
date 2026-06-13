@@ -1,0 +1,5 @@
+package com.example.city_seva
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
